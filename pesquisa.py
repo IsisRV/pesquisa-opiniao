@@ -3,7 +3,7 @@ excelente = 0
 ruim = 0
 
 # Loop para 50 entrevistados
-for i in range(5):
+for i in range(50):
     print(f"\nEntrevistado {i+1}")
 
     nome = input("Nome: ")
